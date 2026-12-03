@@ -14,11 +14,11 @@ Rufus's images were generated with Meshy's image tool under the author's directi
 
 ## Music
 
-`assets/music/rufus-music-loop.mp3` was supplied by the author, with a short fade added at each end so it loops smoothly. **Record the track's source and licence here.** If the repository or its GitHub Pages site is public, the licence must allow the track to be shared publicly online.
+The music is the author's own track, `Rufus_play_music.mp3`. The unedited original is kept as `assets/music/Rufus_play_music_original.mp3`; the page uses `assets/music/rufus-music-loop.mp3`, the same track with a short fade at each end so it loops smoothly. It is the only music in the page: if it cannot load, the page stays quiet rather than playing anything else. **Record the track's source and licence here.** If the repository or its GitHub Pages site is public, the licence must allow the track to be shared publicly online.
 
 | Track | Source | Licence |
 |---|---|---|
-| *to be added* | | |
+| Rufus_play_music.mp3 | *to be added* | *to be added* |
 
 ## Fonts
 
