@@ -10,7 +10,9 @@ Designed, written and art-directed by [lylaElgueretly](https://github.com/lylaEl
 
 ## Try it
 
-Open `index.html` in Chrome, Edge or Safari. The page is a single self-contained file (about 3.8 MB), with the artwork and music built in, so it also works offline once downloaded.
+**Online:** [lylaelgueretly.github.io/Rufus-Interactive-Revision](https://lylaelgueretly.github.io/Rufus-Interactive-Revision/). The page is small (about 50 KB) and loads its artwork and music separately, so it starts quickly.
+
+**Offline:** download `rufus-offline.html` and open it in Chrome, Edge or Safari. It is the same game with every picture and the music built into one file (about 3.8 MB), so it can be shared or copied to tablets and used without internet.
 
 On tablets, open the file in the browser itself (not a preview window), and turn the sound up. Browsers only allow sound after the first tap, so the music starts when the student chooses a revision sheet.
 
@@ -36,7 +38,8 @@ On tablets, open the file in the browser itself (not a preview window), and turn
 ## Repository layout
 
 ```
-index.html              the finished game (self-contained)
+index.html              the game (loads assets/ and voice/)
+rufus-offline.html      the same game as one self-contained file for offline use
 assets/rufus/           Rufus's expressions and paw as small WebP cut-outs
 assets/music/           the looping music track
 voice/                  recorded voice clips go here (see voice/README.md)

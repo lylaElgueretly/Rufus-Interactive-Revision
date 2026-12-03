@@ -1,47 +1,38 @@
-"""Rebuild index.html with the current music and artwork from assets/.
+"""Make rufus-offline.html, a single-file copy of the game.
 
-index.html carries its pictures and music inside it, so it works as a single
-file and offline. After replacing a file in assets/, run:
+index.html loads Rufus's pictures and the music from the assets/ folder, which
+keeps it small and quick online (GitHub Pages). rufus-offline.html has the same
+game with every picture and the music built into the one file, so it can be
+emailed, put on a shared drive or copied to a tablet and used without internet.
+
+After changing index.html or anything in assets/, run:
 
     python tools/build_page.py
-
-The script swaps the new files into index.html and changes nothing else.
 """
 import base64
 import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-PAGE = ROOT / "index.html"
-RUFUS = ROOT / "assets" / "rufus"
-MUSIC = ROOT / "assets" / "music" / "rufus-music-loop.mp3"
-EXPRESSIONS = ["open", "groove", "closed", "look", "happy", "squint", "think"]
+SOURCE = ROOT / "index.html"
+OFFLINE = ROOT / "rufus-offline.html"
+MIME = {".webp": "image/webp", ".mp3": "audio/mpeg"}
 
 
-def data_uri(path, mime):
-    return f"data:{mime};base64," + base64.b64encode(path.read_bytes()).decode()
-
-
-def swap(pattern, replacement, text, label):
-    new, count = re.subn(pattern, lambda m: replacement(m), text, count=1, flags=re.S)
-    if count != 1:
-        raise SystemExit(f"Could not find the {label} in index.html")
-    return new
+def data_uri(rel_path):
+    path = ROOT / rel_path
+    return f"data:{MIME[path.suffix]};base64," + base64.b64encode(path.read_bytes()).decode()
 
 
 def main():
-    html = PAGE.read_text(encoding="utf-8")
-    img = {k: data_uri(RUFUS / f"{k}.webp", "image/webp") for k in EXPRESSIONS}
-    obj = "const IMG={" + ",".join(f'{k}:"{v}"' for k, v in img.items()) + "};"
-    html = swap(r"const IMG=\{.*?\};", lambda m: obj, html, "expression pictures")
-    html = swap(r'const MUSIC_SRC="data:audio/mpeg;base64,[^"]*";',
-                lambda m: f'const MUSIC_SRC="{data_uri(MUSIC, "audio/mpeg")}";', html, "music")
-    for el_id, alt, file in [("leg", "", "leg"), ("fox", "Rufus the fox", "groove"), ("talkImg", "", "talk")]:
-        uri = data_uri(RUFUS / f"{file}.webp", "image/webp")
-        html = swap(rf'id="{el_id}" alt="{alt}" src="data:image/webp;base64,[^"]*"',
-                    lambda m, u=uri, i=el_id, a=alt: f'id="{i}" alt="{a}" src="{u}"', html, f"{el_id} picture")
-    PAGE.write_text(html, encoding="utf-8")
-    print(f"Rebuilt index.html ({len(html) / 1e6:.1f} MB)")
+    html = SOURCE.read_text(encoding="utf-8")
+    paths = sorted(set(re.findall(r'"(assets/(?:rufus|music)/[^"]+\.(?:webp|mp3))"', html)))
+    if not paths:
+        raise SystemExit("No asset paths found in index.html")
+    for rel in paths:
+        html = html.replace(f'"{rel}"', f'"{data_uri(rel)}"')
+    OFFLINE.write_text(html, encoding="utf-8")
+    print(f"Built {OFFLINE.name} with {len(paths)} files built in ({len(html) / 1e6:.1f} MB)")
 
 
 if __name__ == "__main__":

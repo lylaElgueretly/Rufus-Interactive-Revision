@@ -1,6 +1,8 @@
 # Customising
 
-Everything lives in `index.html`. Open it in any text editor (Visual Studio Code is free and works well). The questions, Rufus's lines and the settings are near the top of the main script; the pictures and music are built in and changed with a script.
+Everything lives in `index.html`. Open it in any text editor (Visual Studio Code is free and works well). The questions, Rufus's lines and the settings are near the top of the main script. The pictures and music are separate files in `assets/`.
+
+**After any change,** run `python tools/build_page.py` to refresh `rufus-offline.html`, the single-file copy for offline use.
 
 ## Changing or adding questions
 
@@ -53,7 +55,7 @@ The quickest way to make every clip at once is a batch text-to-speech service th
 ## Changing the music
 
 1. Replace `assets/music/rufus-music-loop.mp3` with your track, keeping the same file name. An instrumental track that loops cleanly works best.
-2. Run `python tools/build_page.py` to build it into `index.html`.
+2. Run `python tools/build_page.py` to refresh the offline copy.
 3. Set Rufus's dance speed to the track's tempo: change `BPM=90` in `index.html` to the track's beats per minute.
 
 ## Changing Rufus's artwork
@@ -61,9 +63,9 @@ The quickest way to make every clip at once is a batch text-to-speech service th
 1. Put the new Meshy images in `art-source/meshy/` (see [Art pipeline](art-pipeline.md)).
 2. Check each one lines up with the master: `python tools/check_alignment.py art-source/meshy/02_base_v2_MASTER.png art-source/meshy/NEW.png`
 3. Update the `SOURCES` table in `tools/make_web_assets.py` if needed, then run it to make the cut-outs.
-4. Run `python tools/build_page.py`.
+4. Run `python tools/build_page.py` to refresh the offline copy.
 
-To connect a new expression to a moment, edit the `EYEIMG` table in `index.html`. For example, when the kind-eyes picture (`kind.webp`) exists, add it to `EXPRESSIONS` in `tools/build_page.py`, rebuild, and change `kind:"open"` to `kind:"kind"`.
+To connect a new expression to a moment, edit the `EYEIMG` table in `index.html`. For example, when the kind-eyes picture (`kind.webp`) exists, add it to the `IMG` list in `index.html` (`kind:"assets/rufus/kind.webp"`), change `kind:"open"` to `kind:"kind"` in `EYEIMG`, and rebuild the offline copy.
 
 ## Python set-up for the tools
 

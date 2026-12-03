@@ -12,7 +12,7 @@ Recorded voice clips in `voice/` are picked up automatically when the site is se
 
 ## Option 2: the single file
 
-`index.html` works on its own, with the artwork and music built in. Share it through your school's learning platform or shared drive, or copy it onto tablets.
+`rufus-offline.html` works on its own, with the artwork and music built in. Share it through your school's learning platform or shared drive, or copy it onto tablets. It works without internet, apart from the fonts, which fall back to the device's own fonts when offline.
 
 - Open it in the browser itself (Chrome, Edge or Safari), not in a preview window. Preview windows in apps and file viewers often block sound.
 - To include recorded voice clips, keep the `voice/` folder next to `index.html`.
@@ -23,7 +23,7 @@ Recorded voice clips in `voice/` are picked up automatically when the site is se
 - **iPhone and iPad volume.** Apple does not let web pages change volume, so on those devices the music is not lowered while Rufus speaks.
 - **Device voices differ.** Without recorded clips, each tablet uses its own voice. Record the clips for a consistent Rufus.
 - **Locking or switching apps** pauses the music; it resumes when the student returns.
-- **Size.** The page is about 3.8 MB, so the first load on a slow network may take a few seconds.
+- **Size.** The online page is about 50 KB and starts at once; the artwork (about 320 KB) and music (about 2.4 MB) load alongside. The offline file is about 3.8 MB in one piece.
 
 ## Tested
 
