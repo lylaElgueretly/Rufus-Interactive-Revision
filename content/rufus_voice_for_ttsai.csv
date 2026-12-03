@@ -1,0 +1,117 @@
+text,filename
+Keep the music going! Get it right and we keep dancing. Get it wrong and I'll stop the music to help.,intro
+Silent mode is on. Get it right and I'll cheer. Get it wrong and I'll help you fix it.,intro-silent
+Spot on!,cheer-1
+Nailed it!,cheer-2
+Brilliant!,cheer-3
+Fox-tastic!,cheer-4
+Top marks!,cheer-5
+You're on fire!,cheer-6
+You fixed it!,fixed-1
+There you go!,fixed-2
+Much better!,fixed-3
+Not quite!,not-quite
+Look at the highlighted words. What job are they doing in the build-up?,hint-01
+"Ask yourself: is this seen, heard, felt, smelt or tasted?",hint-02
+"Does it change where we are, when it is, who we follow, or how it feels?",hint-03
+"Picture the movement in the highlighted words. Is it slow, fast, heavy, careful or wet?",hint-04
+"Read the sentence with each word in the gap. Does it show contrast, reason, timing or result?",hint-05
+Focus on the highlighted words. What is this sentence telling us about the fox?,hint-06
+"Would you find this word in a science textbook, or in a chat with a friend?",hint-07
+"Which phrase fits the job of this sentence: grouping, describing, eating, a role, a threat or protection?",hint-08
+"Which one sounds like a textbook, and which sounds like everyday talk?",hint-09
+"Check the highlighted clue, then try again.",check-clue
+Have another go.,have-another-go
+Here's the answer.,heres-the-answer
+It's short and tells us WHEN: the morning. A time shift at the start launches the quest.,story-01-why
+"The rocky trail and jagged stones are obstacles, and burning sweat and choking dust are senses. Obstacles plus senses: challenges through sensory detail.",story-02-why
+Kael speaks his thoughts aloud and reminds us WHY he is on the quest: to find the silverleaf flower and cure his village.,story-03-why
+Tiko travels beside Kael. A companion who helps the hero is an ally.,story-04-why
+"""Taught him patience and courage"" and ""grown braver"" show the hero changing. That is growth.",story-05-why
+"Creeping shadows and distant thumps create an uneasy feeling. Nothing has happened yet, so it builds tension.",story-06-why
+It tells us directly: this is the first hint that something is wrong.,story-07-why
+"Just two words. The hero reacts, and the full stop makes the reader pause too.",story-08-why
+"It counts first (seven layers), then a colon, then lists seven sounds.",story-09-why
+"Kael speaks, and ""it knows we are here"" hints that something is hunting them.",story-10-why
+"A dark shape appears and vanishes. They move closer to danger, but the climax hasn't happened yet.",story-11-why
+"""The true test waited just beyond the next ridge"" points ahead to the climax without showing it.",story-12-why
+Burning sweat is felt on the skin (touch). Dust in the nose is smell.,story-13-why
+Glinting light is something you see.,story-14-why
+"A cold breeze is felt on the skin, so the sense is touch.",story-15-why
+"Rustles and thumps are noises, so the sense is sound.",story-16-why
+"""The morning"" tells us when we are: a shift in time.",story-17-why
+"The journey suddenly feels hard and tense. The feeling changes, so it is a shift in tone.",story-18-why
+"The answer key says tone: the mood turns calmer and more playful. Focus is also accepted, because the attention moves to Tiko.",story-19-why
+The mood darkens and tension rises: a shift in tone.,story-20-why
+Hobbled means walked unevenly because of an injury. The sprained ankle is the clue.,story-21-why
+Stumbled means tripped or nearly fell. Loose stones make you trip.,story-22-why
+"Thudded means landed with a heavy, dull sound. ""Heavy"" and ""making everyone jump"" are the clues.",story-23-why
+"Careened means rushed wildly, almost out of control. ""Narrowly avoiding"" shows it nearly crashed.",story-24-why
+"Scurried means moved quickly with short, quick steps, like small animals do.",story-25-why
+Trudged means walked slowly and heavily because it is hard work.,story-26-why
+Waded means walked through water.,story-27-why
+Climbed means went up using hands and feet.,story-28-why
+Darted means moved suddenly and quickly from one spot to another.,story-29-why
+"After ""were"" you need an -ing word. Scrambling means climbing quickly using hands and feet.",story-30-why
+"Loped means ran with long, easy strides, like dogs and wolves.",story-31-why
+Crept means moved slowly and quietly. Mist moves gently and silently.,story-32-why
+"After ""a loud"" you need a noun (a thing): thump. ""Thudded"" is a verb, so it doesn't fit.",story-33-why
+"""In case"" means to be ready if something might happen.",story-34-why
+"""Although"" shows contrast: the storm passed, BUT it was still dangerous. ""Despite"" would need ""the storm passing"".",story-35-why
+"""Since"" here means because: he rested because he was exhausted.",story-36-why
+"""Despite"" goes before an -ing word or a noun (training). It shows contrast: he trained, but it was still hard.",story-37-why
+"""As soon as"" means at the very moment that: the second Kael shouted, Tiko darted off.",story-38-why
+"""Is classified as a mammal"" sorts the fox into a group. That is classification.",report-01-why
+Saying which family it belongs to and what it is related to is classification.,report-02-why
+It lists what the fox eats. That is diet.,report-03-why
+"Scavenging is how the fox gets food when prey is scarce, so diet or hunting strategies both work.",report-04-why
+Storing food for later is about what and how it eats: diet.,report-05-why
+"Sharp hearing, smell and a powerful pounce are abilities it uses to hunt, so abilities or hunting strategies both work.",report-06-why
+Following polar bears to get scraps is a clever plan for finding food: a hunting strategy.,report-07-why
+It describes what the fox looks like: its fur and colours. That is appearance.,report-08-why
+"Ears, muzzle and paws describe how it looks, and they help it keep warm, so appearance or abilities both work.",report-09-why
+Climate change and red foxes competing for food are dangers to the species: threats.,report-10-why
+Breeding and releasing foxes is people protecting them: conservation.,report-11-why
+"""Diet"" is the report word. The everyday version is ""what it eats"".",report-12-why
+"""Eat"" is everyday. A report would say ""consumes"" or ""feeds on"".",report-13-why
+"The answer key counts ""hunt"" as technical, because it is the precise word for how predators catch prey.",report-14-why
+"""Look"" is everyday. A report would say ""appearance"".",report-15-why
+"""Appearance"" is the report word for how something looks.",report-16-why
+"""Body"" is everyday. Reports describe features or adaptations.",report-17-why
+"""Conserve"" is the formal word for protecting a species.",report-18-why
+"""Keep"" is everyday. A report would say ""conserve"" or ""preserve"".",report-19-why
+"""Survive"" is the precise report word for staying alive in a habitat.",report-20-why
+"""Live"" is everyday. A report might say ""inhabit"" or ""survive"".",report-21-why
+"""Detect"" is the scientific word for noticing with the senses.",report-22-why
+"""Find"" is everyday. A report would say ""detect"" or ""locate"".",report-23-why
+"""Habitat"" is the scientific word for where an animal lives.",report-24-why
+"""Home"" is everyday. A report would say ""habitat"".",report-25-why
+"""Prey"" is the scientific word for animals that are hunted.",report-26-why
+"""Food"" is everyday. A report might say ""diet"" or ""prey"".",report-27-why
+"""Movement"" is the formal word a report would use.",report-28-why
+"""Walk"" is everyday. A report would describe ""movement"".",report-29-why
+"""Although"" shows contrast and is followed by a full clause (the animal is…). ""Despite"" would need a noun.",report-30-why
+"""Which"" adds extra information about the leap.",report-31-why
+"""Despite"" goes before a noun phrase (its strong build) and shows contrast.",report-32-why
+"""Consequently"" means as a result: it hunts at dawn, so people rarely see it. It often follows a semicolon.",report-33-why
+"""Which"" adds information about the shrinking forest and what it has caused.",report-34-why
+"""Although"" shows contrast: it prefers mountains, BUT it may move lower.",report-35-why
+"""Consequently"" shows a result: the population falls, so groups try harder.",report-36-why
+"""Despite"" goes before an -ing word (having) and shows contrast.",report-37-why
+"""Is classified as"" puts the fox into a group: a small mammal.",report-38-why
+"""Has a feature of"" introduces something about its appearance.",report-39-why
+"""Consumes"" is the report word for eats.",report-40-why
+"""Enable it to"" explains what an ability lets the fox do.",report-41-why
+"""Plays a role in"" shows the fox's importance in the ecosystem.",report-42-why
+"""Is affected by"" introduces threats.",report-43-why
+"""Conservation efforts include"" introduces the ways people protect the species.",report-44-why
+"""Is essential for"" explains why something matters: it is needed for survival.",report-45-why
+"""Is classified as"" is the scientific way to group a species.",report-46-why
+"""Has a feature of"" is report style. ""Looks like"" is chatty.",report-47-why
+"""Plays a role in"" is the formal way to show importance.",report-48-why
+"""Consumes"" is the report word. ""Eats"" is everyday.",report-49-why
+"""Is affected by"" is formal. ""Is hit by"" sounds like news chat.",report-50-why
+"""Conservation efforts include"" is the report phrase.",report-51-why
+"""Is essential for"" is stronger and more formal.",report-52-why
+You did it! Fox-tastic effort! Have a look at your score.,end
+Hey! Don't stop the music! I'll put it back on.,hey

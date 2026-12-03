@@ -1,0 +1,582 @@
+[
+{
+"id": "intro",
+"text": "Keep the music going! Get it right and we keep dancing. Get it wrong and I'll stop the music to help.",
+"when": "Start of a round, music on"
+},
+{
+"id": "intro-silent",
+"text": "Silent mode is on. Get it right and I'll cheer. Get it wrong and I'll help you fix it.",
+"when": "Start of a round, silent mode"
+},
+{
+"id": "cheer-1",
+"text": "Spot on!",
+"when": "Right first time (one picked at random)"
+},
+{
+"id": "cheer-2",
+"text": "Nailed it!",
+"when": "Right first time (one picked at random)"
+},
+{
+"id": "cheer-3",
+"text": "Brilliant!",
+"when": "Right first time (one picked at random)"
+},
+{
+"id": "cheer-4",
+"text": "Fox-tastic!",
+"when": "Right first time (one picked at random)"
+},
+{
+"id": "cheer-5",
+"text": "Top marks!",
+"when": "Right first time (one picked at random)"
+},
+{
+"id": "cheer-6",
+"text": "You're on fire!",
+"when": "Right first time (one picked at random)"
+},
+{
+"id": "fixed-1",
+"text": "You fixed it!",
+"when": "Right on the second try (one picked at random)"
+},
+{
+"id": "fixed-2",
+"text": "There you go!",
+"when": "Right on the second try (one picked at random)"
+},
+{
+"id": "fixed-3",
+"text": "Much better!",
+"when": "Right on the second try (one picked at random)"
+},
+{
+"id": "not-quite",
+"text": "Not quite!",
+"when": "First wrong answer, before the hint"
+},
+{
+"id": "hint-01",
+"text": "Look at the highlighted words. What job are they doing in the build-up?",
+"when": "Hint after a first wrong answer"
+},
+{
+"id": "hint-02",
+"text": "Ask yourself: is this seen, heard, felt, smelt or tasted?",
+"when": "Hint after a first wrong answer"
+},
+{
+"id": "hint-03",
+"text": "Does it change where we are, when it is, who we follow, or how it feels?",
+"when": "Hint after a first wrong answer"
+},
+{
+"id": "hint-04",
+"text": "Picture the movement in the highlighted words. Is it slow, fast, heavy, careful or wet?",
+"when": "Hint after a first wrong answer"
+},
+{
+"id": "hint-05",
+"text": "Read the sentence with each word in the gap. Does it show contrast, reason, timing or result?",
+"when": "Hint after a first wrong answer"
+},
+{
+"id": "hint-06",
+"text": "Focus on the highlighted words. What is this sentence telling us about the fox?",
+"when": "Hint after a first wrong answer"
+},
+{
+"id": "hint-07",
+"text": "Would you find this word in a science textbook, or in a chat with a friend?",
+"when": "Hint after a first wrong answer"
+},
+{
+"id": "hint-08",
+"text": "Which phrase fits the job of this sentence: grouping, describing, eating, a role, a threat or protection?",
+"when": "Hint after a first wrong answer"
+},
+{
+"id": "hint-09",
+"text": "Which one sounds like a textbook, and which sounds like everyday talk?",
+"when": "Hint after a first wrong answer"
+},
+{
+"id": "check-clue",
+"text": "Check the highlighted clue, then try again.",
+"when": "After the hint, when a clue is highlighted"
+},
+{
+"id": "have-another-go",
+"text": "Have another go.",
+"when": "After the hint, when there is no clue"
+},
+{
+"id": "heres-the-answer",
+"text": "Here's the answer.",
+"when": "Second wrong answer, before the explanation"
+},
+{
+"id": "story-01-why",
+"text": "It's short and tells us WHEN: the morning. A time shift at the start launches the quest.",
+"when": "Story Q1 (Build-up elements): explanation after the answer"
+},
+{
+"id": "story-02-why",
+"text": "The rocky trail and jagged stones are obstacles, and burning sweat and choking dust are senses. Obstacles plus senses: challenges through sensory detail.",
+"when": "Story Q2 (Build-up elements): explanation after the answer"
+},
+{
+"id": "story-03-why",
+"text": "Kael speaks his thoughts aloud and reminds us WHY he is on the quest: to find the silverleaf flower and cure his village.",
+"when": "Story Q3 (Build-up elements): explanation after the answer"
+},
+{
+"id": "story-04-why",
+"text": "Tiko travels beside Kael. A companion who helps the hero is an ally.",
+"when": "Story Q4 (Build-up elements): explanation after the answer"
+},
+{
+"id": "story-05-why",
+"text": "“Taught him patience and courage” and “grown braver” show the hero changing. That is growth.",
+"when": "Story Q5 (Build-up elements): explanation after the answer"
+},
+{
+"id": "story-06-why",
+"text": "Creeping shadows and distant thumps create an uneasy feeling. Nothing has happened yet, so it builds tension.",
+"when": "Story Q6 (Build-up elements): explanation after the answer"
+},
+{
+"id": "story-07-why",
+"text": "It tells us directly: this is the first hint that something is wrong.",
+"when": "Story Q7 (Build-up elements): explanation after the answer"
+},
+{
+"id": "story-08-why",
+"text": "Just two words. The hero reacts, and the full stop makes the reader pause too.",
+"when": "Story Q8 (Build-up elements): explanation after the answer"
+},
+{
+"id": "story-09-why",
+"text": "It counts first (seven layers), then a colon, then lists seven sounds.",
+"when": "Story Q9 (Build-up elements): explanation after the answer"
+},
+{
+"id": "story-10-why",
+"text": "Kael speaks, and “it knows we are here” hints that something is hunting them.",
+"when": "Story Q10 (Build-up elements): explanation after the answer"
+},
+{
+"id": "story-11-why",
+"text": "A dark shape appears and vanishes. They move closer to danger, but the climax hasn't happened yet.",
+"when": "Story Q11 (Build-up elements): explanation after the answer"
+},
+{
+"id": "story-12-why",
+"text": "“The true test waited just beyond the next ridge” points ahead to the climax without showing it.",
+"when": "Story Q12 (Build-up elements): explanation after the answer"
+},
+{
+"id": "story-13-why",
+"text": "Burning sweat is felt on the skin (touch). Dust in the nose is smell.",
+"when": "Story Q13 (Sensory details): explanation after the answer"
+},
+{
+"id": "story-14-why",
+"text": "Glinting light is something you see.",
+"when": "Story Q14 (Sensory details): explanation after the answer"
+},
+{
+"id": "story-15-why",
+"text": "A cold breeze is felt on the skin, so the sense is touch.",
+"when": "Story Q15 (Sensory details): explanation after the answer"
+},
+{
+"id": "story-16-why",
+"text": "Rustles and thumps are noises, so the sense is sound.",
+"when": "Story Q16 (Sensory details): explanation after the answer"
+},
+{
+"id": "story-17-why",
+"text": "“The morning” tells us when we are: a shift in time.",
+"when": "Story Q17 (Types of shift): explanation after the answer"
+},
+{
+"id": "story-18-why",
+"text": "The journey suddenly feels hard and tense. The feeling changes, so it is a shift in tone.",
+"when": "Story Q18 (Types of shift): explanation after the answer"
+},
+{
+"id": "story-19-why",
+"text": "The answer key says tone: the mood turns calmer and more playful. Focus is also accepted, because the attention moves to Tiko.",
+"when": "Story Q19 (Types of shift): explanation after the answer"
+},
+{
+"id": "story-20-why",
+"text": "The mood darkens and tension rises: a shift in tone.",
+"when": "Story Q20 (Types of shift): explanation after the answer"
+},
+{
+"id": "story-21-why",
+"text": "Hobbled means walked unevenly because of an injury. The sprained ankle is the clue.",
+"when": "Story Q21 (Movement verbs): explanation after the answer"
+},
+{
+"id": "story-22-why",
+"text": "Stumbled means tripped or nearly fell. Loose stones make you trip.",
+"when": "Story Q22 (Movement verbs): explanation after the answer"
+},
+{
+"id": "story-23-why",
+"text": "Thudded means landed with a heavy, dull sound. “Heavy” and “making everyone jump” are the clues.",
+"when": "Story Q23 (Movement verbs): explanation after the answer"
+},
+{
+"id": "story-24-why",
+"text": "Careened means rushed wildly, almost out of control. “Narrowly avoiding” shows it nearly crashed.",
+"when": "Story Q24 (Movement verbs): explanation after the answer"
+},
+{
+"id": "story-25-why",
+"text": "Scurried means moved quickly with short, quick steps, like small animals do.",
+"when": "Story Q25 (Movement verbs): explanation after the answer"
+},
+{
+"id": "story-26-why",
+"text": "Trudged means walked slowly and heavily because it is hard work.",
+"when": "Story Q26 (Movement verbs): explanation after the answer"
+},
+{
+"id": "story-27-why",
+"text": "Waded means walked through water.",
+"when": "Story Q27 (Movement verbs): explanation after the answer"
+},
+{
+"id": "story-28-why",
+"text": "Climbed means went up using hands and feet.",
+"when": "Story Q28 (Movement verbs): explanation after the answer"
+},
+{
+"id": "story-29-why",
+"text": "Darted means moved suddenly and quickly from one spot to another.",
+"when": "Story Q29 (Movement verbs): explanation after the answer"
+},
+{
+"id": "story-30-why",
+"text": "After “were” you need an -ing word. Scrambling means climbing quickly using hands and feet.",
+"when": "Story Q30 (Movement verbs): explanation after the answer"
+},
+{
+"id": "story-31-why",
+"text": "Loped means ran with long, easy strides, like dogs and wolves.",
+"when": "Story Q31 (Movement verbs): explanation after the answer"
+},
+{
+"id": "story-32-why",
+"text": "Crept means moved slowly and quietly. Mist moves gently and silently.",
+"when": "Story Q32 (Movement verbs): explanation after the answer"
+},
+{
+"id": "story-33-why",
+"text": "After “a loud” you need a noun (a thing): thump. “Thudded” is a verb, so it doesn't fit.",
+"when": "Story Q33 (Movement verbs): explanation after the answer"
+},
+{
+"id": "story-34-why",
+"text": "“In case” means to be ready if something might happen.",
+"when": "Story Q34 (Conjunctions): explanation after the answer"
+},
+{
+"id": "story-35-why",
+"text": "“Although” shows contrast: the storm passed, BUT it was still dangerous. “Despite” would need “the storm passing”.",
+"when": "Story Q35 (Conjunctions): explanation after the answer"
+},
+{
+"id": "story-36-why",
+"text": "“Since” here means because: he rested because he was exhausted.",
+"when": "Story Q36 (Conjunctions): explanation after the answer"
+},
+{
+"id": "story-37-why",
+"text": "“Despite” goes before an -ing word or a noun (training). It shows contrast: he trained, but it was still hard.",
+"when": "Story Q37 (Conjunctions): explanation after the answer"
+},
+{
+"id": "story-38-why",
+"text": "“As soon as” means at the very moment that: the second Kael shouted, Tiko darted off.",
+"when": "Story Q38 (Conjunctions): explanation after the answer"
+},
+{
+"id": "report-01-why",
+"text": "“Is classified as a mammal” sorts the fox into a group. That is classification.",
+"when": "Report Q1 (Report elements): explanation after the answer"
+},
+{
+"id": "report-02-why",
+"text": "Saying which family it belongs to and what it is related to is classification.",
+"when": "Report Q2 (Report elements): explanation after the answer"
+},
+{
+"id": "report-03-why",
+"text": "It lists what the fox eats. That is diet.",
+"when": "Report Q3 (Report elements): explanation after the answer"
+},
+{
+"id": "report-04-why",
+"text": "Scavenging is how the fox gets food when prey is scarce, so diet or hunting strategies both work.",
+"when": "Report Q4 (Report elements): explanation after the answer"
+},
+{
+"id": "report-05-why",
+"text": "Storing food for later is about what and how it eats: diet.",
+"when": "Report Q5 (Report elements): explanation after the answer"
+},
+{
+"id": "report-06-why",
+"text": "Sharp hearing, smell and a powerful pounce are abilities it uses to hunt, so abilities or hunting strategies both work.",
+"when": "Report Q6 (Report elements): explanation after the answer"
+},
+{
+"id": "report-07-why",
+"text": "Following polar bears to get scraps is a clever plan for finding food: a hunting strategy.",
+"when": "Report Q7 (Report elements): explanation after the answer"
+},
+{
+"id": "report-08-why",
+"text": "It describes what the fox looks like: its fur and colours. That is appearance.",
+"when": "Report Q8 (Report elements): explanation after the answer"
+},
+{
+"id": "report-09-why",
+"text": "Ears, muzzle and paws describe how it looks, and they help it keep warm, so appearance or abilities both work.",
+"when": "Report Q9 (Report elements): explanation after the answer"
+},
+{
+"id": "report-10-why",
+"text": "Climate change and red foxes competing for food are dangers to the species: threats.",
+"when": "Report Q10 (Report elements): explanation after the answer"
+},
+{
+"id": "report-11-why",
+"text": "Breeding and releasing foxes is people protecting them: conservation.",
+"when": "Report Q11 (Report elements): explanation after the answer"
+},
+{
+"id": "report-12-why",
+"text": "“Diet” is the report word. The everyday version is “what it eats”.",
+"when": "Report Q12 (Technical vocabulary): explanation after the answer"
+},
+{
+"id": "report-13-why",
+"text": "“Eat” is everyday. A report would say “consumes” or “feeds on”.",
+"when": "Report Q13 (Technical vocabulary): explanation after the answer"
+},
+{
+"id": "report-14-why",
+"text": "The answer key counts “hunt” as technical, because it is the precise word for how predators catch prey.",
+"when": "Report Q14 (Technical vocabulary): explanation after the answer"
+},
+{
+"id": "report-15-why",
+"text": "“Look” is everyday. A report would say “appearance”.",
+"when": "Report Q15 (Technical vocabulary): explanation after the answer"
+},
+{
+"id": "report-16-why",
+"text": "“Appearance” is the report word for how something looks.",
+"when": "Report Q16 (Technical vocabulary): explanation after the answer"
+},
+{
+"id": "report-17-why",
+"text": "“Body” is everyday. Reports describe features or adaptations.",
+"when": "Report Q17 (Technical vocabulary): explanation after the answer"
+},
+{
+"id": "report-18-why",
+"text": "“Conserve” is the formal word for protecting a species.",
+"when": "Report Q18 (Technical vocabulary): explanation after the answer"
+},
+{
+"id": "report-19-why",
+"text": "“Keep” is everyday. A report would say “conserve” or “preserve”.",
+"when": "Report Q19 (Technical vocabulary): explanation after the answer"
+},
+{
+"id": "report-20-why",
+"text": "“Survive” is the precise report word for staying alive in a habitat.",
+"when": "Report Q20 (Technical vocabulary): explanation after the answer"
+},
+{
+"id": "report-21-why",
+"text": "“Live” is everyday. A report might say “inhabit” or “survive”.",
+"when": "Report Q21 (Technical vocabulary): explanation after the answer"
+},
+{
+"id": "report-22-why",
+"text": "“Detect” is the scientific word for noticing with the senses.",
+"when": "Report Q22 (Technical vocabulary): explanation after the answer"
+},
+{
+"id": "report-23-why",
+"text": "“Find” is everyday. A report would say “detect” or “locate”.",
+"when": "Report Q23 (Technical vocabulary): explanation after the answer"
+},
+{
+"id": "report-24-why",
+"text": "“Habitat” is the scientific word for where an animal lives.",
+"when": "Report Q24 (Technical vocabulary): explanation after the answer"
+},
+{
+"id": "report-25-why",
+"text": "“Home” is everyday. A report would say “habitat”.",
+"when": "Report Q25 (Technical vocabulary): explanation after the answer"
+},
+{
+"id": "report-26-why",
+"text": "“Prey” is the scientific word for animals that are hunted.",
+"when": "Report Q26 (Technical vocabulary): explanation after the answer"
+},
+{
+"id": "report-27-why",
+"text": "“Food” is everyday. A report might say “diet” or “prey”.",
+"when": "Report Q27 (Technical vocabulary): explanation after the answer"
+},
+{
+"id": "report-28-why",
+"text": "“Movement” is the formal word a report would use.",
+"when": "Report Q28 (Technical vocabulary): explanation after the answer"
+},
+{
+"id": "report-29-why",
+"text": "“Walk” is everyday. A report would describe “movement”.",
+"when": "Report Q29 (Technical vocabulary): explanation after the answer"
+},
+{
+"id": "report-30-why",
+"text": "“Although” shows contrast and is followed by a full clause (the animal is…). “Despite” would need a noun.",
+"when": "Report Q30 (Conjunctions): explanation after the answer"
+},
+{
+"id": "report-31-why",
+"text": "“Which” adds extra information about the leap.",
+"when": "Report Q31 (Conjunctions): explanation after the answer"
+},
+{
+"id": "report-32-why",
+"text": "“Despite” goes before a noun phrase (its strong build) and shows contrast.",
+"when": "Report Q32 (Conjunctions): explanation after the answer"
+},
+{
+"id": "report-33-why",
+"text": "“Consequently” means as a result: it hunts at dawn, so people rarely see it. It often follows a semicolon.",
+"when": "Report Q33 (Conjunctions): explanation after the answer"
+},
+{
+"id": "report-34-why",
+"text": "“Which” adds information about the shrinking forest and what it has caused.",
+"when": "Report Q34 (Conjunctions): explanation after the answer"
+},
+{
+"id": "report-35-why",
+"text": "“Although” shows contrast: it prefers mountains, BUT it may move lower.",
+"when": "Report Q35 (Conjunctions): explanation after the answer"
+},
+{
+"id": "report-36-why",
+"text": "“Consequently” shows a result: the population falls, so groups try harder.",
+"when": "Report Q36 (Conjunctions): explanation after the answer"
+},
+{
+"id": "report-37-why",
+"text": "“Despite” goes before an -ing word (having) and shows contrast.",
+"when": "Report Q37 (Conjunctions): explanation after the answer"
+},
+{
+"id": "report-38-why",
+"text": "“Is classified as” puts the fox into a group: a small mammal.",
+"when": "Report Q38 (Report phrases): explanation after the answer"
+},
+{
+"id": "report-39-why",
+"text": "“Has a feature of” introduces something about its appearance.",
+"when": "Report Q39 (Report phrases): explanation after the answer"
+},
+{
+"id": "report-40-why",
+"text": "“Consumes” is the report word for eats.",
+"when": "Report Q40 (Report phrases): explanation after the answer"
+},
+{
+"id": "report-41-why",
+"text": "“Enable it to” explains what an ability lets the fox do.",
+"when": "Report Q41 (Report phrases): explanation after the answer"
+},
+{
+"id": "report-42-why",
+"text": "“Plays a role in” shows the fox's importance in the ecosystem.",
+"when": "Report Q42 (Report phrases): explanation after the answer"
+},
+{
+"id": "report-43-why",
+"text": "“Is affected by” introduces threats.",
+"when": "Report Q43 (Report phrases): explanation after the answer"
+},
+{
+"id": "report-44-why",
+"text": "“Conservation efforts include” introduces the ways people protect the species.",
+"when": "Report Q44 (Report phrases): explanation after the answer"
+},
+{
+"id": "report-45-why",
+"text": "“Is essential for” explains why something matters: it is needed for survival.",
+"when": "Report Q45 (Report phrases): explanation after the answer"
+},
+{
+"id": "report-46-why",
+"text": "“Is classified as” is the scientific way to group a species.",
+"when": "Report Q46 (Formal vocabulary): explanation after the answer"
+},
+{
+"id": "report-47-why",
+"text": "“Has a feature of” is report style. “Looks like” is chatty.",
+"when": "Report Q47 (Formal vocabulary): explanation after the answer"
+},
+{
+"id": "report-48-why",
+"text": "“Plays a role in” is the formal way to show importance.",
+"when": "Report Q48 (Formal vocabulary): explanation after the answer"
+},
+{
+"id": "report-49-why",
+"text": "“Consumes” is the report word. “Eats” is everyday.",
+"when": "Report Q49 (Formal vocabulary): explanation after the answer"
+},
+{
+"id": "report-50-why",
+"text": "“Is affected by” is formal. “Is hit by” sounds like news chat.",
+"when": "Report Q50 (Formal vocabulary): explanation after the answer"
+},
+{
+"id": "report-51-why",
+"text": "“Conservation efforts include” is the report phrase.",
+"when": "Report Q51 (Formal vocabulary): explanation after the answer"
+},
+{
+"id": "report-52-why",
+"text": "“Is essential for” is stronger and more formal.",
+"when": "Report Q52 (Formal vocabulary): explanation after the answer"
+},
+{
+"id": "end",
+"text": "You did it! Fox-tastic effort! Have a look at your score.",
+"when": "End of a round"
+},
+{
+"id": "hey",
+"text": "Hey! Don't stop the music! I'll put it back on.",
+"when": "If a student taps the sound button themselves"
+}
+]
